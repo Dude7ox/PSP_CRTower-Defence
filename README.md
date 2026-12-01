@@ -12,6 +12,7 @@ five waves. Every ten waves an enemy modifier is added to the run.
 **Folder on the memory stick:** `ms0:/PSP/GAME/CRTowerDefence/`
 
 ![CRTower Defence icon](ICON0.PNG)
+![Gameplay](gameplay.jpg)
 
 ## Features
 
