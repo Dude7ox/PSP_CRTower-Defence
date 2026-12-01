@@ -8,7 +8,9 @@ sketch the route, place towers along it, survive the waves, and pick a perk ever
 five waves. Every ten waves an enemy modifier is added to the run.
 
 **Version:** 0.5 (pre-release)  
+
 **Target:** PSP-2000 / PSP-3000, PSP-1000 UNTESTED 
+
 **Folder on the memory stick:** `ms0:/PSP/GAME/CRTowerDefence/`
 
 ![CRTower Defence icon](ICON0.PNG)
